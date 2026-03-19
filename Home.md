@@ -1,2 +1,2 @@
-[**# Playwright with TypeScript / JavaScript Tutorials**](https://docs.google.com/document/d/1O5NSFhHGc9icU3rfERSolAhLUxy2NxyiujsztN3ICL8/edit?usp=sharing)
+[**# Playwright with TypeScript / JavaScript Tutorials**](https://docs.google.com/document/d/1O5NSFhHGc9icU3rfERSolAhLUxy2NxyiujsztN3ICL8/edit?tab=t.0)
 
